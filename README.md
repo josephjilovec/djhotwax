@@ -17,7 +17,7 @@ npm run dev
 ```
 
 ## Vercel
-Import `josephjilovec/djhotwax` and leave Vercel settings at defaults:
+Import `<repository-owner>/<repository-name>` and leave Vercel settings at defaults:
 - Framework: Next.js
 - Root: `./`
 - Build: default
@@ -26,5 +26,7 @@ Import `josephjilovec/djhotwax` and leave Vercel settings at defaults:
 
 ## Form delivery
 
-DJ Hotwax forms submit directly through FormSubmit AJAX to `realjjemail@gmail.com`. No API key or Vercel environment variable is required.
 
+
+
+General inquiries use the Summit Hill Holdings inquiry route. Recipient and sender settings are held in server-side deployment configuration. Missing delivery configuration returns a clear failure; the page must not claim a message was sent.

@@ -2,7 +2,7 @@
 
 import { FormEvent, useState } from "react";
 
-const FORM_ENDPOINT = "https://formsubmit.co/ajax/realjjemail@gmail.com";
+const FORM_ENDPOINT = "https://summithillholdings.com/api/inquiry?venture=dj-hotwax";
 
 export function ContactForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
@@ -62,9 +62,10 @@ export function ContactForm() {
         {status === "sent"
           ? "Message received."
           : status === "error"
-            ? "Could not send. Email realjjemail@gmail.com."
+            ? "Your message was not sent. Please keep a copy and try again later."
             : "Licensing · placements · collaborations"}
       </p>
+    <p className="contact-routing-note">Business inquiries are handled by Summit Hill Holdings. Please omit confidential records.</p>
     </form>
   );
 }

@@ -14,5 +14,5 @@ export function SiteFooter(){
       <span>Jazz · Hip-hop · Global rhythms · Electronic</span>
       
     </div>
-  </footer>
+  <p style={{ gridColumn: "1 / -1", margin: 0, padding: "16px 24px", fontSize: "12px", lineHeight: 1.6 }}><a href="https://summithillholdings.com/" style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "3px" }}>Summit Hill Holdings</a></p></footer>
 }

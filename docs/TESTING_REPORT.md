@@ -14,5 +14,7 @@
 
 ## Form delivery
 
-DJ Hotwax forms submit directly through FormSubmit AJAX to `realjjemail@gmail.com`. No API key or Vercel environment variable is required.
 
+
+
+General inquiries use the Summit Hill Holdings inquiry route. Recipient and sender settings are held in server-side deployment configuration. Missing delivery configuration returns a clear failure; the page must not claim a message was sent.
