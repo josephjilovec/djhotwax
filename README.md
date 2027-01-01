@@ -30,3 +30,6 @@ Import `<repository-owner>/<repository-name>` and leave Vercel settings at defau
 
 
 General inquiries use the Summit Hill Holdings inquiry route. Recipient and sender settings are held in server-side deployment configuration. Missing delivery configuration returns a clear failure; the page must not claim a message was sent.
+
+## Social catalog metadata
+Export a review-only public metadata snapshot for DJ HOT WAX scheduling with `npm run --silent export:social`. See [social metadata handoff](docs/SOCIAL_METADATA_HANDOFF.md); no publishing or media retrieval occurs.
